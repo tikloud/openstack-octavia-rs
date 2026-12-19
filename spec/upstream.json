@@ -1,0 +1,11 @@
+{
+  "repository": "gtema/openstack",
+  "ref": "main",
+  "commit": "15e60c49810754575cabf5f7023b4df164f459c0",
+  "source_dir": "openstack_types/data/load-balancer",
+  "source_path": "openstack_types/data/load-balancer/v2.27.yaml",
+  "versioned": true,
+  "sha256": "e376581061f8f86c6c6f02c4d69ed6fd5c74e3d1e631c0d7a167d92117247c76",
+  "spec_version": "2.27",
+  "title": "OpenStack Load Balancing API"
+}
