@@ -23,13 +23,13 @@ token handling, service-catalog endpoint discovery and OpenStack error details.
 
 ## Dependency
 
-This release targets OpenStack **2026.2 (Hibiscus)**: crate version `2026.2.0`, tag `v2026.2.0`.
+This release targets OpenStack **2026.2 (Hibiscus)** and mirrors the upstream **octavia** service version `19.0.0`: crate version `19.0.0`, tag `v19.0.0`.
 
 This crate is distributed through GitHub tags, not crates.io:
 
 ```toml
 [dependencies]
-openstack-octavia = { git = "https://github.com/tikloud/openstack-octavia-rs", tag = "v2026.2.0" }
+openstack-octavia = { git = "https://github.com/tikloud/openstack-octavia-rs", tag = "v19.0.0" }
 openstack-core = { git = "https://github.com/tikloud/openstack-rust", tag = "v2026.2.0" }
 ```
 

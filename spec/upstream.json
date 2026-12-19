@@ -8,5 +8,6 @@
   "sha256": "e376581061f8f86c6c6f02c4d69ed6fd5c74e3d1e631c0d7a167d92117247c76",
   "spec_version": "2.27",
   "title": "OpenStack Load Balancing API",
-  "openstack_release": "2026.2"
+  "openstack_release": "2026.2",
+  "openstack_service_version": "19.0.0"
 }
